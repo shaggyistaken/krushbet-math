@@ -1,0 +1,31 @@
+{
+  "name": "krushbet-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript probability, expected-value, crypto withdrawal fee drag, and provably-fair HMAC-SHA256 verification library powering krushbet.com.",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "license": "MIT",
+  "homepage": "https://krushbet.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shaggyistaken/krushbet-math.git"
+  },
+  "keywords": [
+    "provably-fair",
+    "hmac-sha256",
+    "probability",
+    "expected-value",
+    "crypto",
+    "usdt",
+    "calculators",
+    "typescript",
+    "plinko",
+    "mines"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
